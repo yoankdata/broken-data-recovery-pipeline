@@ -137,4 +137,3 @@ ORDER BY count DESC;
 *   **Docker**: Containerized database environment.
 
 ---
-*Maintained by Nubi. v1.0 Released.*
